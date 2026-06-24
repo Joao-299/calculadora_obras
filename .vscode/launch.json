@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-Application<Calculadorap-Obra_JoaoN.Torres>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.Calculadorap.Obra_JoaoN.Torres.Application",
+            "projectName": "Calculadorap-Obra_JoaoN.Torres",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
